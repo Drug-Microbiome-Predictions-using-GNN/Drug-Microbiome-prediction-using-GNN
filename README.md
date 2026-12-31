@@ -3,7 +3,7 @@
 
 Which gut bacterium changes which drug? Given a drug and a bacterial strain, the models predict whether the strain biotransforms the drug (binary link prediction).
 
-**[Open the live demo](https://noorcissist.github.io/Drug-Microbiome-prediction-using-GNN/)**: pick a drug to see the ranked strains and the graph. The demo shows precomputed results, not live model inference.
+**[Open the live demo]( https://drug-microbiome-predictions-using-gnn.github.io/Drug-Microbiome-prediction-using-GNN/)**: pick a drug to see the ranked strains and the graph. The demo shows precomputed results, not live model inference.
 
 ## Data
 
